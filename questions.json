@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "<div style='display:flex'><div style='width:50%'>You get up in the morning and look at the clock. The hour hand is at 7. The minute hand is at 12. What is the time you should say?</div><div style='width:50%'><img style='width:70%' src='./question/1.png'></div></div>",
+    "options": ["7 ‘o’ clock", "8 ’o’ clock", "12 ‘o’ clock", "7:30"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Ruby has a bath in the morning. Now the long needle points at 12 and short needle is at 8. What is the time shown in the clock?",
+    "options": ["8 ‘o’ clock", "9 ‘o’ clock", "12 ‘o’ clock", "8: 12"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "<div style='display:flex'><div style='width:60%'>Ruby eats breakfast in the morning and looks at the clock. The hour hand is between 8 and 9. The minute hand is in between 11 and 12. What is the time Ruby should say?</div><div style='width:40%'><img style='width:80%' src='./question/2.png'></div></div>",
+    "options": ["9 ‘O’ clock", "12 ‘O’ clock", "8:57", "11 ‘o’ clock"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "After that, Ruby went out to play. The hour hand was then at 11 and minute hand at 8. Help him tell the time to his mom.",
+    "options": ["11 ‘o’ clock", "12 ‘o’ clock", "11:40", "12:30"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Now Ruby is going to his maths tuition. He looks at the clock to see whether he is late. The clock shows the hour hand at 4 and the minute hand at 3. What is the time shown in the clock?",
+    "options": ["4:30", "4:15", "4:45", "3:15"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "What is the time shown in the clock below?<br><img style='width:35%' src='./question/3.png'>",
+    "options": ["5:30", "5:45", "5:15", "3:15"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Tell the time from the clock?<br><img style='width:35%' src='./question/4.png'>",
+    "options": ["8:15", "3:15", "3:08", "8:30"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "What time should Ruby say from the clock?<br><img style='width:35%' src='./question/5.png'>",
+    "options": ["11:30", "11:45", "11:20", "11:00"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Ruby returned home from the park. Now the clock shows the hour hand at 5 and the minute hand at 6. What is the current time?",
+    "options": ["5:30", "5:15", "5:45", "5:40"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "<div style='display:flex'><div style='width:50%'>What time should Ruby say to mom if it's a minute hand at 6 and hour hand also at 6?</div><div style='width:50%'><img style='width:70%' src='./question/6.png'></div></div>",
+    "options": ["6:60", "6:30", "6:40", "6:45"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "What is the time shown in clock?<br><img style='width:35%' src='./question/7.png'>",
+    "options": ["10:15", "10:30", "10:40", "10:50"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Is the time shown in the clock half past 8?<br><img style='width:35%' src='./question/8.png'>",
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "The clock has its short needle between 8 and 9 and long needle at 7. What time Ruby should say to mom?",
+    "options": ["8:35", "8 hours 35 minutes", "9:35", "Both A and B"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q14",
+    "question": "<div style='display:flex'><div style='width:50%'>What time should Ruby say when he looks at this clock?</div><div style='width:50%'><img style='width:70%' src='./question/9.png'></div></div>",
+    "options": ["4:32", "4:35", "4:40", "4:37"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q15",
+    "question": "What is the time shown in the clock?<br><img style='width:35%' src='./question/10.png'>",
+    "options": ["Quarter past 10", "Quarter to 10", "Half past 10", "10 ‘o’ clock"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Is the time shown in clock quarter to 4?<br><img style='width:35%' src='./question/11.png'>",
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Ruby eats his breakfast at 8:25. Where should the hour hand and minute hand pointing to?",
+    "options": ["Hour hand at 8 and minute hand at 5", "Hour hand at 8 and minute hand at 2", "Hour hand at 8 and minute"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18",
+    "question": "When the hour hand is between 6 and 7 and the minute hand at 9, what time should he say to mom?",
+    "options": ["Quarter to 7", "Quarter to 9", "Quarter past 7", "Quarter past 6"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19",
+    "question": "If long needle is at 6 and short needle at 9, what is the time?",
+    "options": ["Half past 9", "Half past 6", "Quarter past 9", "Quarter past 6"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Where should Ruby draw the hour hand and minute hand if time is 6:15?",
+    "options": ["Hour hand at 3 and minute hand at 9", "Hour hand at 6 and minute hand at 3", "Hour hand at 9 and minute hand at 6", "Hour hand at 6 and minute hand at 6"],
+    "correct": 1
+  }
+]
